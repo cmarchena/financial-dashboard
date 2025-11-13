@@ -31,26 +31,28 @@ pip install uv
 
 ## Quick Start with uv
 
-1. **Clone or navigate to the project directory**
-
-2. **Create a virtual environment and install dependencies**
+1. **Initialize the project**
 
    ```bash
-   # Create virtual environment
-   uv venv
-
-   # Install dependencies from requirements.txt
-   uv pip install -r requirements.txt
+   uv init
    ```
 
-3. **Run the main financial data fetcher**
+2. **Install dependencies**
 
    ```bash
-   # Activate the virtual environment
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
+   uv add -r requirements.txt
+   ```
 
-   # Run the main script
-   python main.py
+3. **Sync dependencies**
+
+   ```bash
+   uv sync
+   ```
+
+4. **Run the main financial data fetcher**
+
+   ```bash
+   uv run main.py
    ```
 
 ## Project Structure
@@ -71,11 +73,7 @@ financial-dashboard/
 Fetches and displays comprehensive financial data:
 
 ```bash
-# Activate virtual environment first
-source .venv/bin/activate
-
-# Run the fetcher
-python main.py
+uv run main.py
 ```
 
 **Sample Output:**
